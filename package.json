@@ -1,0 +1,33 @@
+{
+  "name": "arch-docs-skill",
+  "version": "1.0.0",
+  "description": "Claude Code skill for generating architecture documentation and TAB review packs",
+  "keywords": [
+    "claude",
+    "claude-code",
+    "skill",
+    "architecture",
+    "documentation",
+    "tab",
+    "technical-assurance",
+    "hld",
+    "lld",
+    "governance"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bin": {
+    "arch-docs-skill": "./bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "skill/"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
